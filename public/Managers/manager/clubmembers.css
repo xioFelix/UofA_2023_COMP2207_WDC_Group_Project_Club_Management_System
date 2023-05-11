@@ -9,7 +9,7 @@ body {
 }
 
 /*顶部图片*/
-img.Logorelative{
+img.Logorelative {
     position: relative;
     height: 100%;
     width: 100%;
@@ -58,7 +58,7 @@ img.Logorelative{
 
 /* Footer */
 .footer {
-    display:flex;
+    display: flex;
     padding: 20px;
     background-color: #7ba1a8;
     color: #BFCFD4;
@@ -73,7 +73,7 @@ img.Logorelative{
 }
 
 /*底部图片*/
-img.LogoBottom{
+img.LogoBottom {
     position: relative;
     max-height: 150px;
     float: left;
@@ -83,7 +83,7 @@ img.LogoBottom{
     /* display: inline-block; */
 }
 
-.footercolumn{
+.footercolumn {
     float: left;
     position: relative;
     padding-right: 30px;
@@ -98,17 +98,16 @@ i {
 }
 
 /* club-members */
-h1{
+h1 {
     font-size: 150%;
-    margin-left: 5%;
 }
 
-.in_left{
+.in_left {
     font-size: 120%;
     text-align: right;
 }
 
-.in_right{
+.in_right {
     float: right;
 }
 
@@ -124,11 +123,15 @@ input[type=button] {
     padding-left: 20px;
 }
 
-.information{
+.title {
     margin: 10px 30px 30px 30px;
 }
 
-.half{
+.information {
+    margin: 10px 30px 30px 30px;
+}
+
+.half {
     display: inline-block;
     width: 49%;
 }
