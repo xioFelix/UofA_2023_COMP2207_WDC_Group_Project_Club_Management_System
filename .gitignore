@@ -110,3 +110,7 @@ dist
 
 # VSCode configs
 .vscode/
+.idea/
+.env
+.env.*
+!.env.example
